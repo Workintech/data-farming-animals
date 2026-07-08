@@ -29,10 +29,11 @@ print("\n\n📝 Dördüncü Gün: Hayvanları Besle")
 
 # 1. Tüm hayvanlarını `animals` listesinde sakla
 # BURAYA KODUNU YAZ
-#animals = [cow, female_chicken, male_chicken]
+animals = [cow, female_chicken, male_chicken]
 # 2. Her hayvan için `feed` yöntemini çağır (liste üzerinde bir döngü kullan)
 # BURAYA KODUNU YAZ
-#for animal in animals:
+for animal in animals:
+    animal.feed()
     
 # 3. TODO'ları değiştirin
 
@@ -40,4 +41,7 @@ print("\n\n📝 Dördüncü Gün: Hayvanları Besle")
 # "The cow produced ## liters of milk"
 # "The female chicken produced ## eggs"
 # "The male chicken produced ## eggs"
-pass  # KODUNUZ BURAYA
+# KODUNUZ BURAYA
+print(f"The cow produced {cow.milk} liters of milk")
+print(f"The female chicken produced {female_chicken.eggs} eggs")
+print(f"The male chicken produced {male_chicken.eggs} eggs")
