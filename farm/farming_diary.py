@@ -28,11 +28,12 @@ print(f"Erkek tavuk {male_chicken.talk()} diyor")
 print("\n\n📝 Dördüncü Gün: Hayvanları Besle")
 
 # 1. Tüm hayvanlarını `animals` listesinde sakla
-pass  # BURAYA KODUNU YAZ
-
+# BURAYA KODUNU YAZ
+#animals = [cow, female_chicken, male_chicken]
 # 2. Her hayvan için `feed` yöntemini çağır (liste üzerinde bir döngü kullan)
-pass  # BURAYA KODUNU YAZ
-
+# BURAYA KODUNU YAZ
+#for animal in animals:
+    
 # 3. TODO'ları değiştirin
 
 # 4. Aşağıdaki 3 satırı yazdırın:
